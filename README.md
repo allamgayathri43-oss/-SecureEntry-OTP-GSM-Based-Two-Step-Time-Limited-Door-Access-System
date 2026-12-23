@@ -455,7 +455,7 @@ It checks PIN persistence across power cycles, thousands of simulated power cuts
 
 The composite below shows the LCD screens of the running firmware: login prompts, OTP entry with the 59 → 00 countdown, the access-granted, wrong-OTP, blocked, expired and GSM-failure screens, a remote-block cancellation, and the admin PIN and menu screens.
 
-![SecureEntry LCD Screens](images/results/secureentry_lcd_screens_combined.png)
+![Project Image](images/image.png)
 > 📷 The image above is rendered from the exact screen strings in `scheduler.c`, `menu.c` and `gsm.c`. **Replace it with photographs or Proteus screenshots of your running hardware** (`images/results/`), and add the received SMS screenshot (OTP + BLOCK confirmation).
 
 
