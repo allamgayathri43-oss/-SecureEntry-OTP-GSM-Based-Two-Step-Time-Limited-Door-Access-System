@@ -127,7 +127,8 @@ Secure-Entry-OTP-GSM-Door-Access-Controller/
 
 The following block diagram illustrates the overall hardware architecture of the SecureEntry OTP system. The LPC2148 microcontroller coordinates keypad input, GSM communication, EEPROM storage, LCD display, and door motor control.
 
-![SecureEntry OTP System Architecture](images/block_diagram.png)
+<img width="1058" height="745" alt="image" src="https://github.com/user-attachments/assets/998177ca-c219-46ea-a9af-4558ba65e2c3" />
+
 **Figure 1: SecureEntry OTP System Architecture**
 
 ### Signal Flow
