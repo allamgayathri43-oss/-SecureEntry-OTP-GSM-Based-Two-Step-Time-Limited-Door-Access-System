@@ -168,9 +168,7 @@ The LPC2148 (ARM7TDMI-S) performs the following operations:
 
 The following flowchart illustrates the end-to-end process of the SecureEntry OTP system, including the user login state machine, administrator interrupt handling, and background SMS receiver.
 
-### System Flowchart
-
-![SecureEntry OTP System Flowchart](images/flowchart.png)
+![SecureEntry OTP Flowchart](./images/secureentry_flowchart_combined.png)
 
 **Figure 2: SecureEntry OTP System Flowchart**
 ## 🔄 6. Data Movement Summary
